@@ -20,7 +20,6 @@
     }
 
 }
-
 </pre>
 
 ## Changing the default color to green
