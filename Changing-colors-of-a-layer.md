@@ -32,7 +32,7 @@
 #uicontrol float gamma slider(min=0.05, max=2.5, default=1.0, step=0.05)
 #uicontrol bool colour checkbox(default=true)
 
-  void main() {
+void main() {
     float pix =  normalized();
     pix = pow(pix,gamma);
 
@@ -41,6 +41,6 @@
     } else {
       emitGrayscale(pix) ;
     }
-
+}
 </pre>
 1. The new histogram should redraw below and you can modify the sliders or other controls.
